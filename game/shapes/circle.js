@@ -3,7 +3,7 @@
 import Vector2 from '../vector2.js';
 
 export class Circle {
-    constructor(x, y, radius, color = 'blue', velocity = new Vector2(0, 0), acceleration = new Vector2(0, 0)) {
+    constructor(x, y, radius, color = 'blue', velocity = new Vector2(100, 0), acceleration = new Vector2(0, 0)) {
         this.position = new Vector2(x, y);
         this.velocity = velocity;
         this.acceleration = acceleration;
